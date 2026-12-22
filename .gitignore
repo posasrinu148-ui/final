@@ -1,0 +1,59 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Private document storage (never commit government PDFs or exports)
+storage/
+private/
+uploads/
+exports/
+
+# ML datasets and model artifacts (keep directory markers)
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+ml/data/reviewed/*
+!ml/data/reviewed/.gitkeep
+ml/models/*
+!ml/models/.gitkeep
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Tesseract tessdata binaries and mirrored config files
+web/backend/tessdata/*
+!web/backend/tessdata/.gitkeep
+
+# Isolated ML virtual environment and processed cache
+ml/.venv/
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/processed/*
+!ml/data/processed/.gitkeep
+

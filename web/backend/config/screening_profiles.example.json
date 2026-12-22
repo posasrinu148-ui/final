@@ -1,0 +1,33 @@
+{
+  "_comment": "Template for department-specific government-document screening. Do NOT treat generic terms as legal/authenticity verification. Copy outside Git or point CLEARDOC_SCREENING_CONFIG_PATH to your department's approved file.",
+  "reference_mode": "estimate_only",
+  "config_name": "Example Department Template (Unverified)",
+  "header_terms": [
+    "government",
+    "department",
+    "ministry",
+    "secretariat",
+    "directorate",
+    "collectorate",
+    "ప్రభుత్వం",
+    "ప్రభుత్వ",
+    "శాఖ",
+    "కార్యాలయం",
+    "ఉత్తర్వు"
+  ],
+  "id_patterns": [
+    {
+      "label": "G.O. reference format",
+      "regex": "\\bG\\.?O\\.?\\s*(?:Ms|Rt|P)\\.?\\s*No\\.?\\s*\\d+"
+    },
+    {
+      "label": "Memo / Letter / Proceedings / Rc. reference format",
+      "regex": "\\b(?:Memo|Lr|Proc|Rc|Circular|Notification)\\.?\\s*No\\.?\\s*[A-Za-z0-9/\\-]+"
+    },
+    {
+      "label": "Telugu order number format",
+      "regex": "(?:ఉత్తర్వు|మెమో|సూచన|ప్రకటన)\\s*సంఖ్య\\s*[:\\-]?\\s*[0-9A-Za-z/\\-]+"
+    }
+  ],
+  "authorized_logo_files": []
+}

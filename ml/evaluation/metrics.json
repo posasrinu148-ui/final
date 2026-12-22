@@ -1,0 +1,342 @@
+{
+  "model_version": "telugu_ged_rag_v1",
+  "cv_tuned_threshold": 0.43,
+  "latency_ms_per_sentence_cpu": 1.46,
+  "dev_balanced_184": {
+    "always_error_dummy": {
+      "threshold": 0.5,
+      "accuracy": 0.4565,
+      "balanced_accuracy": 0.5,
+      "precision": 0.4565,
+      "recall": 1.0,
+      "f1": 0.6269,
+      "f0_5": 0.5122,
+      "roc_auc": 0.5,
+      "fpr": 1.0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 100,
+        "fn": 0,
+        "tp": 84
+      }
+    },
+    "tfidf_logreg_no_rag": {
+      "threshold": 0.5,
+      "accuracy": 0.6141,
+      "balanced_accuracy": 0.5917,
+      "precision": 0.6512,
+      "recall": 0.3333,
+      "f1": 0.4409,
+      "f0_5": 0.5469,
+      "roc_auc": 0.6367,
+      "fpr": 0.15,
+      "confusion_matrix": {
+        "tn": 85,
+        "fp": 15,
+        "fn": 56,
+        "tp": 28
+      }
+    },
+    "rag_similarity_only": {
+      "threshold": 0.5,
+      "accuracy": 0.4946,
+      "balanced_accuracy": 0.5302,
+      "precision": 0.4731,
+      "recall": 0.9405,
+      "f1": 0.6295,
+      "f0_5": 0.5253,
+      "roc_auc": 0.6255,
+      "fpr": 0.88,
+      "confusion_matrix": {
+        "tn": 12,
+        "fp": 88,
+        "fn": 5,
+        "tp": 79
+      }
+    },
+    "rag_ml_logreg": {
+      "threshold": 0.5,
+      "accuracy": 0.6359,
+      "balanced_accuracy": 0.6174,
+      "precision": 0.6667,
+      "recall": 0.4048,
+      "f1": 0.5037,
+      "f0_5": 0.5903,
+      "roc_auc": 0.6762,
+      "fpr": 0.17,
+      "confusion_matrix": {
+        "tn": 83,
+        "fp": 17,
+        "fn": 50,
+        "tp": 34
+      }
+    },
+    "rag_ml_linearsvc": {
+      "threshold": 0.5,
+      "accuracy": 0.625,
+      "balanced_accuracy": 0.6074,
+      "precision": 0.6415,
+      "recall": 0.4048,
+      "f1": 0.4964,
+      "f0_5": 0.5743,
+      "roc_auc": 0.6705,
+      "fpr": 0.19,
+      "confusion_matrix": {
+        "tn": 81,
+        "fp": 19,
+        "fn": 50,
+        "tp": 34
+      }
+    },
+    "rag_ml_rf": {
+      "threshold": 0.5,
+      "accuracy": 0.6087,
+      "balanced_accuracy": 0.5886,
+      "precision": 0.625,
+      "recall": 0.3571,
+      "f1": 0.4545,
+      "f0_5": 0.5435,
+      "roc_auc": 0.6514,
+      "fpr": 0.18,
+      "confusion_matrix": {
+        "tn": 82,
+        "fp": 18,
+        "fn": 54,
+        "tp": 30
+      }
+    },
+    "rag_ml_ensemble": {
+      "threshold": 0.43,
+      "accuracy": 0.663,
+      "balanced_accuracy": 0.6538,
+      "precision": 0.6571,
+      "recall": 0.5476,
+      "f1": 0.5974,
+      "f0_5": 0.6319,
+      "roc_auc": 0.6739,
+      "fpr": 0.24,
+      "confusion_matrix": {
+        "tn": 76,
+        "fp": 24,
+        "fn": 38,
+        "tp": 46
+      }
+    }
+  },
+  "dev_raw_100": {
+    "always_error_dummy": {
+      "threshold": 0.5,
+      "accuracy": 0.84,
+      "balanced_accuracy": 0.5,
+      "precision": 0.84,
+      "recall": 1.0,
+      "f1": 0.913,
+      "f0_5": 0.8678,
+      "roc_auc": 0.5,
+      "fpr": 1.0,
+      "confusion_matrix": {
+        "tn": 0,
+        "fp": 16,
+        "fn": 0,
+        "tp": 84
+      }
+    },
+    "tfidf_logreg_no_rag": {
+      "threshold": 0.5,
+      "accuracy": 0.38,
+      "balanced_accuracy": 0.4792,
+      "precision": 0.8235,
+      "recall": 0.3333,
+      "f1": 0.4746,
+      "f0_5": 0.6364,
+      "roc_auc": 0.4754,
+      "fpr": 0.375,
+      "confusion_matrix": {
+        "tn": 10,
+        "fp": 6,
+        "fn": 56,
+        "tp": 28
+      }
+    },
+    "rag_similarity_only": {
+      "threshold": 0.5,
+      "accuracy": 0.8,
+      "balanced_accuracy": 0.5015,
+      "precision": 0.8404,
+      "recall": 0.9405,
+      "f1": 0.8876,
+      "f0_5": 0.8587,
+      "roc_auc": 0.6949,
+      "fpr": 0.9375,
+      "confusion_matrix": {
+        "tn": 1,
+        "fp": 15,
+        "fn": 5,
+        "tp": 79
+      }
+    },
+    "rag_ml_logreg": {
+      "threshold": 0.5,
+      "accuracy": 0.45,
+      "balanced_accuracy": 0.5461,
+      "precision": 0.8718,
+      "recall": 0.4048,
+      "f1": 0.5528,
+      "f0_5": 0.7083,
+      "roc_auc": 0.5826,
+      "fpr": 0.3125,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 5,
+        "fn": 50,
+        "tp": 34
+      }
+    },
+    "rag_ml_linearsvc": {
+      "threshold": 0.5,
+      "accuracy": 0.45,
+      "balanced_accuracy": 0.5461,
+      "precision": 0.8718,
+      "recall": 0.4048,
+      "f1": 0.5528,
+      "f0_5": 0.7083,
+      "roc_auc": 0.5781,
+      "fpr": 0.3125,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 5,
+        "fn": 50,
+        "tp": 34
+      }
+    },
+    "rag_ml_rf": {
+      "threshold": 0.5,
+      "accuracy": 0.42,
+      "balanced_accuracy": 0.5536,
+      "precision": 0.8824,
+      "recall": 0.3571,
+      "f1": 0.5085,
+      "f0_5": 0.6818,
+      "roc_auc": 0.657,
+      "fpr": 0.25,
+      "confusion_matrix": {
+        "tn": 12,
+        "fp": 4,
+        "fn": 54,
+        "tp": 30
+      }
+    },
+    "rag_ml_ensemble": {
+      "threshold": 0.43,
+      "accuracy": 0.57,
+      "balanced_accuracy": 0.6176,
+      "precision": 0.902,
+      "recall": 0.5476,
+      "f1": 0.6815,
+      "f0_5": 0.7986,
+      "roc_auc": 0.6042,
+      "fpr": 0.3125,
+      "confusion_matrix": {
+        "tn": 11,
+        "fp": 5,
+        "fn": 38,
+        "tp": 46
+      }
+    }
+  },
+  "examples": {
+    "tp": [
+      {
+        "text": "అంతా ఎలెక్ ట్రి స్రీన్లలో చూసే ప్రపంచ నిజమొ కాదో తెలియని సందేహాలతో దానిపై నమ్మకం పోతోంది.",
+        "true_label": 1,
+        "prob_error": 0.7195,
+        "reference": "అంతా ఎలక్ట్రిక్ స్క్రీన్‌లలో చూసే ప్రపంచం నిజమో కాదో తెలియని సందేహాలతో దానిపై నమ్మకం పోతుంది.",
+        "top_rag_sim": 0.1644
+      },
+      {
+        "text": "సోషల్ మీడియా ఒకరకంగా హాని చేయాలనుకున్నా దాని వెనుక ఉన్నది కూడా సామాన్య మనుషులే అదీ మనము ఆ సమాజంలోనే ఉన్నాం.",
+        "true_label": 1,
+        "prob_error": 0.8407,
+        "reference": "సోషల్ మీడియా ఒకరకంగా హాని చేయాలనుకున్నా, దాని వెనుక ఉన్నవారు కూడా సామాన్య మనుషులే, అదీ మనం ఆ సమాజంలోనే ఉన్నాం.",
+        "top_rag_sim": 0.3043
+      },
+      {
+        "text": "సోషల్ మీడియాలో జరిగే ప్రతి మంచీ, చెడూ అది అందిరి భాధ్యత.",
+        "true_label": 1,
+        "prob_error": 0.4402,
+        "reference": "సోషల్ మీడియాలో జరిగే ప్రతి మంచీ, చెడూ అది అందరి బాధ్యత.",
+        "top_rag_sim": 0.2528
+      }
+    ],
+    "fp": [
+      {
+        "text": "అదుపులో ఉన్నంత వరకు ఎలాంటి హాని జరగదు.",
+        "true_label": 0,
+        "prob_error": 0.567,
+        "reference": "అదుపులో ఉన్నంత వరకు ఎలాంటి హాని జరగదు.",
+        "top_rag_sim": 0.186
+      },
+      {
+        "text": "సోషల్ మీడియా ఒకరకంగా హాని చేయాలనుకున్నా, దాని వెనుక ఉన్నవారు కూడా సామాన్య మనుషులే, అదీ మనం ఆ సమాజంలోనే ఉన్నాం.",
+        "true_label": 0,
+        "prob_error": 0.677,
+        "reference": "సోషల్ మీడియా ఒకరకంగా హాని చేయాలనుకున్నా, దాని వెనుక ఉన్నవారు కూడా సామాన్య మనుషులే, అదీ మనం ఆ సమాజంలోనే ఉన్నాం.",
+        "top_rag_sim": 0.2293
+      },
+      {
+        "text": "ఒక చారిత్రక ప్రదేశాన్ని సందర్శించండి",
+        "true_label": 0,
+        "prob_error": 0.6837,
+        "reference": "ఒక చారిత్రక ప్రదేశాన్ని సందర్శించండి",
+        "top_rag_sim": 0.2519
+      }
+    ],
+    "fn": [
+      {
+        "text": "వాటికి మన ఏ ప్రవర్తన చూపుతమొ దాన్ని బట్టి ఈ సమాజం బాగుపడుతుంది.",
+        "true_label": 1,
+        "prob_error": 0.1994,
+        "reference": "వాటికి మన ఏ ప్రవర్తన చూపుతామో దాన్ని బట్టి ఈ సమాజం బాగుపడుతుంది.",
+        "top_rag_sim": 0.1975
+      },
+      {
+        "text": "అందులో భాగంగాానే కొన్ని రోజుల క్రితం నేను లక్నోకి వెళ్ళాను.",
+        "true_label": 1,
+        "prob_error": 0.1622,
+        "reference": "అందులో భాగంగాానే కొన్ని రోజుల క్రితం నేను లక్నోకి వెళ్లాను.",
+        "top_rag_sim": 0.2399
+      },
+      {
+        "text": "లక్నో చేరుకునేసరికి సమయం ఎనిమిది అయ్యింది.",
+        "true_label": 1,
+        "prob_error": 0.3032,
+        "reference": "లఖనౌ చేరుకునే సరికి సమయం ఎనిమిది అయ్యింది.",
+        "top_rag_sim": 0.1941
+      }
+    ],
+    "tn": [
+      {
+        "text": "అంతా ఎలక్ట్రిక్ స్క్రీన్‌లలో చూసే ప్రపంచం నిజమో కాదో తెలియని సందేహాలతో దానిపై నమ్మకం పోతుంది.",
+        "true_label": 0,
+        "prob_error": 0.2375,
+        "reference": "అంతా ఎలక్ట్రిక్ స్క్రీన్‌లలో చూసే ప్రపంచం నిజమో కాదో తెలియని సందేహాలతో దానిపై నమ్మకం పోతుంది.",
+        "top_rag_sim": 0.172
+      },
+      {
+        "text": "సోషల్ మీడియాలో జరిగే ప్రతి మంచీ, చెడూ అది అందరి బాధ్యత.",
+        "true_label": 0,
+        "prob_error": 0.2611,
+        "reference": "సోషల్ మీడియాలో జరిగే ప్రతి మంచీ, చెడూ అది అందరి బాధ్యత.",
+        "top_rag_sim": 0.2598
+      },
+      {
+        "text": "వాటికి మన ఏ ప్రవర్తన చూపుతామో దాన్ని బట్టి ఈ సమాజం బాగుపడుతుంది.",
+        "true_label": 0,
+        "prob_error": 0.1693,
+        "reference": "వాటికి మన ఏ ప్రవర్తన చూపుతామో దాన్ని బట్టి ఈ సమాజం బాగుపడుతుంది.",
+        "top_rag_sim": 0.191
+      }
+    ]
+  },
+  "web_connected": false
+}

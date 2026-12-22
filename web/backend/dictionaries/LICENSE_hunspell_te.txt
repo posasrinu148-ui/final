@@ -1,0 +1,6 @@
+Files: dictionaries/te_IN/*
+Copyright: 2005 IndLinux <Khadir.khader69@rediffmail.com>
+           2010 Arjuna Rao Chavala <arjunaraoc@googlemail.com>
+License: GPL-2+
+Source: Debian package hunspell-te (1:7.5.0-1), upstream libreoffice-dictionaries.
+Note: Full GPL-2+ license obligations apply if redistributing te_IN.dic / te_IN.aff.
