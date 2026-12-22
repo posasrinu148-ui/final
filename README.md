@@ -2,6 +2,7 @@
 # ClearDoc (Telugu-Only Restart)
 
 ClearDoc is a human-in-the-loop proofreading system for official **Telugu (`te`)** government PDFs.
+live link: ``https://final-production-91a8a90f.up.railway.app``
 
 Workflow goal:
 1. Accept PDF uploads (stored privately outside the database).
