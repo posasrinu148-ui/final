@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import secrets
 import time
 from contextlib import asynccontextmanager
@@ -718,6 +719,39 @@ def create_app(store: EphemeralSessionStore | None = None) -> FastAPI:
             samesite="lax",
         )
         return res
+
+    # Serve built Vite SPA when deployed as a single full-stack container
+    frontend_dist_env = os.getenv("CLEARDOC_FRONTEND_DIST", "").strip()
+    frontend_dist = (
+        Path(frontend_dist_env)
+        if frontend_dist_env
+        else (Path(__file__).resolve().parent.parent.parent / "frontend" / "dist")
+    )
+    if frontend_dist.is_dir() and (frontend_dist / "index.html").is_file():
+        dist_root = frontend_dist.resolve()
+
+        @app.get("/", include_in_schema=False)
+        def serve_spa_index() -> FileResponse:
+            return FileResponse(dist_root / "index.html")
+
+        @app.exception_handler(404)
+        async def serve_spa_fallback(request: Request, exc: Any) -> Response:
+            path = request.url.path
+            if (
+                request.method in ("GET", "HEAD")
+                and path != "/api"
+                and not path.startswith("/api/")
+            ):
+                rel = path.lstrip("/")
+                if rel:
+                    candidate = (dist_root / rel).resolve()
+                    if candidate.is_relative_to(dist_root) and candidate.is_file():
+                        return FileResponse(candidate)
+                return FileResponse(dist_root / "index.html")
+            return JSONResponse(
+                status_code=404,
+                content={"detail": getattr(exc, "detail", "Not Found")},
+            )
 
     return app
 

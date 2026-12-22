@@ -1,0 +1,15 @@
+.git
+ml
+references
+test.pdf
+**/__pycache__
+**/.pytest_cache
+**/.venv
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+!web/backend/.env.example
+!web/frontend/.env.example
+web/backend/tessdata/*
+!web/backend/tessdata/.gitkeep
